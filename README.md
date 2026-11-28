@@ -18,6 +18,15 @@ A document integrity verification prototype using the InterPlanetary File System
 
 A full-stack application built with React, TypeScript, ASP.NET Core, and PostgreSQL. Includes authentication, reviewer and restaurant-owner roles, restaurant management, reviews, filtering, sorting, and pagination.
 
+## Competitive programming
+
+Peak contest ratings:
+
+- [Codeforces](https://codeforces.com/profile/AbdulAhadKhan): **1642 (Expert)**
+- [CodeChef](https://www.codechef.com/users/abdul030801): **2022 (5-star)**
+- [LeetCode](https://leetcode.com/u/AbdulAhadKhan030801/): **2108.69**
+- [AtCoder](https://atcoder.jp/users/AbdulAhadKhan): **1124**
+
 ## More about me
 
 - Microsoft Global Hackathon 2024 winner.
