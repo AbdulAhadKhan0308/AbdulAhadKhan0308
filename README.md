@@ -24,7 +24,7 @@ Peak contest ratings:
 
 - [Codeforces](https://codeforces.com/profile/AbdulAhadKhan): **1642 (Expert)**
 - [CodeChef](https://www.codechef.com/users/abdul030801): **2022 (5-star)**
-- [LeetCode](https://leetcode.com/u/AbdulAhadKhan030801/): **2108.69**
+- [LeetCode](https://leetcode.com/u/AbdulAhadKhan030801/): **2109**
 - [AtCoder](https://atcoder.jp/users/AbdulAhadKhan): **1124**
 
 ## More about me
