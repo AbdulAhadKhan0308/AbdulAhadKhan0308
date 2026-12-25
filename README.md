@@ -14,9 +14,9 @@ A C++17 logging library with file and console sinks, timestamp formatting, confi
 
 A document integrity verification prototype using the InterPlanetary File System (IPFS) for storage and Ethereum to record document hashes and detect modifications.
 
-### [ReviewFinder — Restaurant review platform](https://github.com/AbdulAhadKhan0308/ReviewFinder)
+### [Alex Gordon — Decompilation and Android port](https://github.com/AbdulAhadKhan0308/alex-gordon-decompilation)
 
-A full-stack application built with React, TypeScript, ASP.NET Core, and PostgreSQL. Includes authentication, reviewer and restaurant-owner roles, restaurant management, reviews, filtering, sorting, and pagination.
+I used Ghidra to decompile the 2008 Windows platformer and rebuilt it for Android in C++17 and Java. The port supports touch and gamepad controls. Automated replays cleared all 50 levels using only player inputs.
 
 ## 🏆 Competitive programming
 
